@@ -201,7 +201,7 @@ Se você quiser usar a versão online, clique <a href="https://finances-api-qnsf
 Clone o repositório
 
 ```sh
-git clone https://github.com/tiago3292/finances
+git clone https://github.com/tiago3292/flux
 cd finances
 ```
 <h3 id="backend">Backend</h3>
